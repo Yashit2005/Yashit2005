@@ -1,0 +1,59 @@
+<svg width="340" height="250" viewBox="0 0 340 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="340" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131926"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="50%" stop-color="#00D9F5"/>
+      <stop offset="100%" stop-color="#7B2FF7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D9F5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00D9F5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="338" height="248" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="338" height="3" rx="1.5" fill="url(#accent)"/>
+  <circle cx="170" cy="128" r="95" fill="url(#glow)"/>
+
+  <!-- Subtle orbital rings -->
+  <ellipse cx="170" cy="128" rx="118" ry="62" stroke="#1f2937" stroke-width="1" stroke-dasharray="4 4"/>
+  <ellipse cx="170" cy="128" rx="76" ry="38" stroke="#263244" stroke-width="1"/>
+
+  <!-- Connector lines -->
+  <line x1="170" y1="128" x2="72" y2="66" stroke="#00F5A0" stroke-opacity="0.5" stroke-width="1.2"/>
+  <line x1="170" y1="128" x2="268" y2="66" stroke="#00D9F5" stroke-opacity="0.5" stroke-width="1.2"/>
+  <line x1="170" y1="128" x2="72" y2="192" stroke="#7B2FF7" stroke-opacity="0.55" stroke-width="1.2"/>
+  <line x1="170" y1="128" x2="268" y2="192" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+
+  <!-- Center core -->
+  <rect x="122" y="103" width="96" height="50" rx="10" fill="#161b22" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="170" y="124" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">15 LIVE SYSTEMS</text>
+  <text x="170" y="140" text-anchor="middle" fill="#00D9F5" font-family="Consolas, monospace" font-size="9.5">~31K Core LOC</text>
+
+  <!-- Node 1: ML / PEFT -->
+  <rect x="18" y="42" width="108" height="44" rx="8" fill="#161b22" stroke="#00F5A0" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="72" y="61" text-anchor="middle" fill="#00F5A0" font-family="Consolas, monospace" font-size="9.5" font-weight="700">PyTorch / GenAI</text>
+  <text x="72" y="76" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="9">LoRA · RAG · CLIP</text>
+
+  <!-- Node 2: C++17 Systems -->
+  <rect x="214" y="42" width="108" height="44" rx="8" fill="#161b22" stroke="#00D9F5" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="268" y="61" text-anchor="middle" fill="#00D9F5" font-family="Consolas, monospace" font-size="9.5" font-weight="700">C++17 Systems</text>
+  <text x="268" y="76" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="9">LSM · LOB · SegTree</text>
+
+  <!-- Node 3: Quant / Causal -->
+  <rect x="18" y="170" width="108" height="44" rx="8" fill="#161b22" stroke="#7B2FF7" stroke-opacity="0.75" stroke-width="1"/>
+  <text x="72" y="189" text-anchor="middle" fill="#a78bfa" font-family="Consolas, monospace" font-size="9.5" font-weight="700">Quant &amp; Causal</text>
+  <text x="72" y="204" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="9">DSR · Uplift · Bandits</text>
+
+  <!-- Node 4: Data / MLOps -->
+  <rect x="214" y="170" width="108" height="44" rx="8" fill="#161b22" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="268" y="189" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="9.5" font-weight="700">MLOps &amp; SQL</text>
+  <text x="268" y="204" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="9">XGBoost · DAG · A/B</text>
+
+  <!-- Bottom label -->
+  <text x="170" y="236" text-anchor="middle" fill="#6e7681" font-family="Consolas, monospace" font-size="8.5">IIT BOMBAY · ZERO-WRAPPER ENGINEERING</text>
+</svg>
