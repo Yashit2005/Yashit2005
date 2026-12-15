@@ -196,10 +196,6 @@ Zero-dependency 21-model SQL warehouse with a Kahn-DAG runner, BLAKE2b-proved in
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yashit2005&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashit2005/Yashit2005/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yashit2005/Yashit2005/output/github-snake.svg" />
