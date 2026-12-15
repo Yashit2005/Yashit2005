@@ -41,7 +41,7 @@ class Yashit:
 
 </td>
 <td width="40%" valign="middle" align="center">
-  <img src="./assets/systems-orbit.svg" width="100%" alt="Yashit Systems Architecture"/>
+  <img src="./assets/systems-orbit.svg" width="310" alt="Yashit Systems Architecture"/>
 </td>
 </tr>
 </table>
