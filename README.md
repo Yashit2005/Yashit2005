@@ -19,25 +19,32 @@
 ---
 
 <!-- ===================== ABOUT ===================== -->
-<img align="right" width="330" src="./assets/systems-orbit.svg" alt="Yashit Systems Architecture"/>
-
 ### 🧠 About me
+
+<table>
+<tr>
+<td width="60%" valign="middle">
 
 ```python
 class Yashit:
     education = "B.Tech, IIT Bombay (2023 – 2027)"
     location  = "Mumbai / Gurgaon, India"
-    ml_builds = ["From-scratch LoRA", "RAG eval harness",
-                 "Fraud MLOps", "Bandit router", "Causal uplift"]
-    systems   = ["C++17 LSM-Tree", "C++17 Limit Order Book",
-                 "SQL DAG warehouse", "Segment Tree server"]
-    status    = "Open to ML, Quant & Systems internships / roles"
+    ml_builds = ["From-scratch LoRA", "RAG eval",
+                 "Fraud MLOps", "Bandit router", "Uplift"]
+    systems   = ["C++17 LSM-Tree", "C++17 Order Book",
+                 "SQL DAG warehouse", "SegTree TCP"]
+    status    = "Open to ML, Quant & Systems roles"
 
     def philosophy(self):
         return "Build from scratch. Prove with tests. Ship live."
 ```
 
-<br clear="right"/>
+</td>
+<td width="40%" valign="middle" align="center">
+  <img src="./assets/systems-orbit.svg" width="100%" alt="Yashit Systems Architecture"/>
+</td>
+</tr>
+</table>
 
 ---
 
